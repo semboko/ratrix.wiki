@@ -5,7 +5,7 @@ Welcome to **Ratrix**! This project is still in development, and we’d love you
 ## 🛠 Contribution Workflow  
 
 ### 📌 1. Find an Issue  
-- Check the **[Issues](https://github.com/your-repo/issues)** tab for open tasks.  
+- Check the **[Issues](https://github.com/semboko/ratrix/issues)** tab for open tasks.  
 - Look for **"Good First Issue"** if you’re new to Rust.  
 - Have an idea? Feel free to **open a new issue**!  
 
